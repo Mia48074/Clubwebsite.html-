@@ -22,14 +22,90 @@ margin:15px;
 
 .heart-image{
   display: block;
-  width: min(400px, 100%);
-  height: auto;
-  margin: 20px auto;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+  margin-bottom: 20px;
 }
 
 .involvement-image{
   display: block;
-  width: min(400px, 100%);
-  height: auto;
-  margin: 20px auto;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.about-content{
+  max-width: 1050px;
+  padding-bottom: 40px;
+}
+
+.about-title{
+  margin: 28px 0 18px;
+  font-size: 4rem;
+}
+
+.meeting-box{
+  padding: 28px;
+  box-shadow: 0 8px 20px rgba(107, 63, 94, 0.12);
+  margin-top: 24px;
+  background: rgba(255, 248, 253, 0.88);
+}
+
+.intro-box{
+  padding: 28px;
+  box-shadow: 0 8px 20px rgba(107, 63, 94, 0.12);
+  text-align: center;
+}
+
+.intro-title{
+  margin: 0 0 16px;
+  color: #704b78;
+  background: transparent;
+  font-size: 1.7rem;
+}
+
+.slideshow-link{
+  display: inline-block;
+  padding: 10px;
+  border: 1px solid #a56d9c;
+  border-radius: 8px;
+  color: #704b78;
+  background-color: #fff8fd;
+}
+
+.gallery-title{
+  margin: 0 0 18px;
+  font-size: 2.8rem;
+}
+
+.meeting-title{
+  margin: 0 0 18px;
+  font-size: 2.8rem;
+}
+
+.meeting-card{
+  margin-bottom: 14px;
+  padding: 18px;
+  border: 1px solid #e4b7dc;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.meeting-label{
+  color: #80577f;
+  font-family: "Courgette", cursive;
+  font-size: 1.05rem;
+}
+
+.meeting-text{
+  margin: 8px 0 0;
+  color: #563d58;
+  font-size: 1.1rem;
+}
+
+.gallery-section{
+  margin-top: 30px;
 }

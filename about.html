@@ -36,22 +36,46 @@
     </div>
   </div>
 </nav>
-  <h1 class="header">About Our Club</h1>
-  <h2 class="description" style="text-align:center">Giving Back to Our Community While Unleasing Our Creativity</h2>
-  <a class="header" style="text-align:center" href="https://www.canva.com/design/DAHT0lyekjc/8auYdSJ54CM3nwC40hza1Q/edit">This week's slideshow!</a>
-  <div class="container">
-    <div class="row g-3">
-      <div class="col-4">
-        <img class="img-fluid w-100 rounded" src="images/bracelet-1.jpg" alt="Colorful handmade glass bead bracelets">
+  <main class="about-content container">
+    <h1 class="header about-title">About Our Club</h1>
+    <section class="intro-box content-box">
+      <h2 class="description intro-title">Giving Back to Our Community While Unleashing Our Creativity</h2>
+      <a class="slideshow-link" href="https://www.canva.com/design/DAHT0lyekjc/8auYdSJ54CM3nwC40hza1Q/edit">This week's slideshow!</a>
+    </section>
+
+    <section class="meeting-box content-box" aria-labelledby="meeting-heading">
+      <h2 id="meeting-heading" class="header meeting-title">Come Create With Us</h2>
+      <div class="meeting-card">
+        <span class="meeting-label">When & where</span>
+        <p class="meeting-text">Room 101 during lunch</p>
       </div>
-      <div class="col-4">
-        <img class="img-fluid w-100 rounded" src="images/bracelet-2.jpg" alt="White and blue handmade bead bracelet with a star and an eye bead">
+      <div class="meeting-card">
+        <span class="meeting-label">What we do</span>
+        <p class="meeting-text">Make jewelry and give back to our community</p>
       </div>
-      <div class="col-4">
-        <img class="img-fluid w-100 rounded" src="images/bracelet-3.jpg" alt="Handmade green glass bead bracelet">
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading" class="header gallery-title">A Little Inspiration</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <img class="card-img-top" src="bracelet-1.jpg" alt="Colorful handmade glass bead bracelets">
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img class="card-img-top" src="bracelet-2.jpg" alt="White and blue handmade bead bracelet with a star and an eye bead">
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img class="card-img-top" src="bracelet-3.jpg" alt="Handmade green glass bead bracelet">
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
+    </section>
+  </main>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
