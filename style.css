@@ -61,9 +61,14 @@ margin:15px;
 
 .intro-title{
   margin: 0 0 16px;
-  color: #704b78;
   background: transparent;
+}
+
+#about-text{
   font-size: 1.7rem;
+  font-family: "Courgette", cursive;
+  color: #704b78;
+  text-align: center;
 }
 
 .slideshow-link{
